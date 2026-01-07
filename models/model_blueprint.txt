@@ -1,0 +1,21 @@
+User
+├── fullName        : String
+├── email           : String
+├── password        : String
+├── contact         : Number
+├── picture         : DB (image/file reference)
+├── isAdmin         : Boolean
+├── cart            : Array
+│   └── [ProductReference]
+├── orders          : Array
+│   └── [OrderReference]
+
+
+Product
+├── image           : String / DB (image reference)
+├── name            : String
+├── price           : Number
+├── discount        : Number
+├── bgColor         : String
+├── panelColor      : String
+└── textColor       : String
