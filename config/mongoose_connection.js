@@ -1,9 +1,9 @@
 import mongoose from "mongoose";
-
+import config from "config";
 mongoose
-  .connect("mongodb://127.0.0.1:27017/scatch")
+  .connect(`${config.get("MONGODB_URI")}/scatch`)
   .then(() => {
-    console.log("connected to mongo server");
+    console.log("connected");
   })
   .catch((err) => {
     console.log(err);
