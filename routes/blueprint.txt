@@ -1,0 +1,18 @@
+/
+├─ signup (or login)
+│  ├─ GET    → show signup/login form
+│  └─ POST   → submit signup/login data
+├─ shop
+│  └─ GET    → show all products/shop page
+├─ users
+│  └─ cart
+│     ├─ GET    → view user's cart
+│     └─ POST   → add item to cart / update cart
+├─ admin
+│  └─ GET    → show admin panel
+└─ owner
+   ├─ products
+   │  └─ GET    → show all products (owner view)
+   └─ admin
+      ├─ GET    → show owner admin panel
+      └─ POST   → create new product
